@@ -1,0 +1,8 @@
+{
+  "extraKnownMarketplaces": {
+    "prompt-master": {
+      "source": { "source": "github", "repo": "bkimpo44-cmd/prompt-master" }
+    }
+  },
+  "enabledPlugins": { "prompt-master@prompt-master": true }
+}
