@@ -1,5 +1,13 @@
 {
   "name": "prompt-master",
-  "owner": { "name": "bkimpo44-cmd" },
-  "plugins": [{ "name": "prompt-master", "source": "./" }]
+  "owner": {
+    "name": "bkimpo44-cmd"
+  },
+  "description": "Prompt Master: a Claude Code plugin that rewrites your rough draft into a clear, effective prompt before you send it.",
+  "plugins": [
+    {
+      "name": "prompt-master",
+      "source": "./"
+    }
+  ]
 }
