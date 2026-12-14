@@ -2,5 +2,6 @@
   "name": "prompt-master",
   "version": "0.1.0",
   "description": "One-click Prompt Master: rewrites your rough draft into a clear, effective prompt before you send it",
+  "license": "MIT",
   "types": "./types/index.d.ts"
 }
